@@ -11,7 +11,7 @@ Org defaults for PeleOs Technologies LLC, a US medical device company in orthope
 
 ## Verify
 
-`gate` runs doc-audit (and nothing else; there is no code). Run `gitleaks git --redact --no-banner` before a commit.
+`gate` runs doc-audit plus the detected workflows and canon checks (`gate --list`). Run `gitleaks git --redact --no-banner` before a commit.
 
 ## Invariants
 
