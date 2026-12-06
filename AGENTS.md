@@ -17,4 +17,3 @@ Org defaults for PeleOs Technologies LLC, a US medical device company in orthope
 
 - Public repo. No device data, clinical claims, trial results, regulatory status or customer names; those are NOMAD's call and stay out of the profile unless he supplies the wording.
 - Private internal guidance goes in `PeleOs-LLC/.github-private`, never here.
-- Actions are pinned to a full commit SHA.
